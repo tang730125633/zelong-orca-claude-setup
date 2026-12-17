@@ -1,0 +1,42 @@
+{
+  "schema": "zelong-orca-appearance-preset/v1",
+  "plugin": {
+    "id": "zelong.claude-warm-paper",
+    "version": "1.1.0"
+  },
+  "settings": {
+    "theme": "system",
+    "pluginAppThemeLight": "plugin:zelong.claude-warm-paper/claude-warm-paper",
+    "pluginAppThemeDark": "plugin:zelong.claude-warm-paper/claude-warm-charcoal",
+    "terminalThemeLight": "plugin:zelong.claude-warm-paper/claude-warm-paper",
+    "terminalThemeDark": "plugin:zelong.claude-warm-paper/claude-warm-charcoal",
+    "claudeCodeThemeSync": true,
+    "appFontFamily": "Source Serif 4, Noto Serif SC",
+    "nativeChatAppearance": {
+      "fontFamily": "Source Serif 4, Noto Serif SC",
+      "fontSize": 24,
+      "contrast": 150
+    },
+    "terminalFontFamily": "Monaco",
+    "terminalFontSize": 14,
+    "terminalFontWeight": 500,
+    "terminalFontWeightBold": 700,
+    "terminalLineHeight": 1,
+    "terminalPaddingX": 10,
+    "terminalPaddingY": 10,
+    "terminalCursorStyle": "block",
+    "terminalCursorBlink": true,
+    "terminalLigatures": "auto",
+    "terminalInactivePaneOpacity": 0.9
+  },
+  "optionalMatchaTerminal": {
+    "terminalThemeId": "plugin:zelong.claude-warm-paper/ghostty-matcha",
+    "terminalColorOverrides": {
+      "background": "#28352E",
+      "foreground": "#D3DDD5",
+      "cursor": "#A8C5A2",
+      "selectionBackground": "#46594D",
+      "selectionForeground": "#E4EBE5"
+    }
+  }
+}

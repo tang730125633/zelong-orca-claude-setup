@@ -1,0 +1,45 @@
+{
+  "manifestVersion": 2,
+  "id": "claude-warm-paper",
+  "publisher": "zelong",
+  "name": "Claude Warm Paper for Orca",
+  "version": "1.1.0",
+  "execution": "data",
+  "description": "Restrained, eye-friendly Claude warm paper themes for Orca: Claude Warm Paper (ivory light) and Claude Warm Charcoal (warm dark), with high-visibility active bot/workspace selection, matching syntax highlighting, and terminal palettes.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "claude-warm-paper",
+        "title": "Claude Warm Paper",
+        "path": "themes/claude-warm-paper.json"
+      },
+      {
+        "id": "claude-warm-charcoal",
+        "title": "Claude Warm Charcoal",
+        "path": "themes/claude-warm-charcoal.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "claude-warm-paper",
+        "title": "Claude Warm Paper",
+        "path": "terminal/claude-warm-paper.json"
+      },
+      {
+        "id": "claude-warm-charcoal",
+        "title": "Claude Warm Charcoal",
+        "path": "terminal/claude-warm-charcoal.json"
+      },
+      {
+        "id": "ghostty-matcha",
+        "title": "Ghostty Matcha",
+        "path": "terminal/ghostty-matcha.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
